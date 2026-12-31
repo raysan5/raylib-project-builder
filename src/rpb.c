@@ -48,7 +48,7 @@
 *
 *   LICENSE: zlib/libpng
 *
-*   Copyright (c) 2025-2026 raylib technologies (@raylibtech) / Ramon Santamaria (@raysan5)
+*   Copyright (c) 2025-2027 raylib technologies (@raylibtech) / Ramon Santamaria (@raysan5)
 *
 *   This software is provided "as-is", without any express or implied warranty. In no event
 *   will the authors be held liable for any damages arising from the use of this software.
@@ -1454,7 +1454,7 @@ static void ShowCommandLineInfo(void)
     printf("// more info and bugs-report: github.com/raysan5/raylib-project-builder         //\n");
     printf("// feedback and support:      ray[at]raylib.com                                 //\n");
     printf("//                                                                              //\n");
-    printf("// Copyright (c) 2025-2026 Ramon Santamaria (@raysan5)                          //\n");
+    printf("// Copyright (c) 2025-2027 Ramon Santamaria (@raysan5)                          //\n");
     printf("//                                                                              //\n");
     printf("//////////////////////////////////////////////////////////////////////////////////\n\n");
 
