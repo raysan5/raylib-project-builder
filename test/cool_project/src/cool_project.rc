@@ -12,7 +12,7 @@ BEGIN
       VALUE "FileDescription", "Cool Project | A very cool project game"
       VALUE "FileVersion", "1.0"
       VALUE "InternalName", "cool_project"
-      VALUE "LegalCopyright", "(c) 2026 Ramon Santamaria"
+      VALUE "LegalCopyright", "(c) 2027 Ramon Santamaria"
       //VALUE "OriginalFilename", "cool_project.exe"
       VALUE "ProductName", "Cool Project"
       VALUE "ProductVersion", "1.0"
